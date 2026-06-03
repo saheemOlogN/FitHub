@@ -101,7 +101,6 @@ type()
 
 
 
-/* banner slider */
 
 const bannerImages=[
 "./assets/gym1.jpg",
